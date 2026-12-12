@@ -90,7 +90,7 @@ export function Hero({ isDark }: HeroProps) {
               isDark ? 'text-gray-400' : 'text-gray-600'
             }`}
           >
-            Assistant System Engineer at TCS, building enterprise solutions with Java Spring Boot and C# ASP.NET across the BFSI and full-stack domains.
+            Assistant System Engineer at TCS, building full-stack solutions with Java Spring Boot and C# ASP.NET.
           </motion.p>
 
           <motion.div
@@ -100,7 +100,7 @@ export function Hero({ isDark }: HeroProps) {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <motion.a
-              href="https://resume.anjali.tech"
+              href="https://resume.anjaliv.tech"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}

@@ -37,8 +37,8 @@ function App() {
         <Skills isDark={isDark} />
         <Experience isDark={isDark} />
         <Training isDark={isDark} />
-        <Education isDark={isDark} />
         <Projects isDark={isDark} />
+        <Education isDark={isDark} />
         <Contact isDark={isDark} />
         <Footer isDark={isDark} />
       </div>

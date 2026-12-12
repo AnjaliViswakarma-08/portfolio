@@ -16,7 +16,6 @@ export function Experience({ isDark }: ExperienceProps) {
       role: 'Assistant System Engineer',
       period: 'October 2026 – Present',
       location: 'Bangalore',
-      domain: 'BFSI',
       image: 'https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/media-kit/tcs-light-logo.png',
     },
   ];
@@ -102,11 +101,6 @@ export function Experience({ isDark }: ExperienceProps) {
                   </div>
                 </div>
 
-                <div className="inline-block">
-                  <span className="px-4 py-1.5 rounded-full text-sm font-bold bg-gradient-to-r from-green-500 to-green-700 text-white shadow-lg">
-                    {item.domain}
-                  </span>
-                </div>
               </div>
 
               <motion.div

@@ -14,15 +14,15 @@ export function Projects({ isDark }: ProjectsProps) {
     {
       title: 'B-Loan Origination',
       description:
-        'Designed a centralized BFSI loan origination system for banks and NBFCs to manage the complete loan journey—from application and document submission through KYC verification, review, approval or rejection, disbursement, and repayment tracking.',
-      tech: ['C#', 'ASP.NET', 'SQL Server', 'BFSI'],
+        'Designed a centralized loan-origination workflow with PostgreSQL for data storage and an HTML, CSS, and JavaScript frontend, covering application submission, review, approval, and repayment tracking.',
+      tech: ['C#', 'ASP.NET', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript'],
       github: null,
       demo: null,
     },
     {
       title: 'Inventory Management System',
       description:
-        'A full-stack inventory platform for supplier, product, stock, and sales management. It uses Spring Boot REST APIs with MySQL persistence and includes stock updates, transaction handling, validation, and React-based frontend integration.',
+        'A full-stack inventory platform for supplier, product, stock, and sales management. It uses Spring Boot REST APIs with MySQL persistence and a React frontend, including stock updates, transaction handling, and validation.',
       tech: ['Java', 'Spring Boot', 'Spring Data JPA', 'MySQL', 'React', 'REST APIs'],
       github: 'https://github.com/AnjaliViswakarma-08/InventoryMS',
       demo: null,

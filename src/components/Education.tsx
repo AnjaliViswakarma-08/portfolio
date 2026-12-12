@@ -15,9 +15,8 @@ export function Education({ isDark }: EducationProps) {
       institution: 'Government College of Engineering, Keonjhar',
       degree: 'B.Tech in Computer Science',
       period: '2022 – 2026',
-      grade: 'GPA: 7.88',
+      grade: 'CGPA: 8.13',
       image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL8X3iCbExhD8FNvizicRf96olV8LjiSq15GAnXEuwTj-BbRgwpYu7P4U&s=10',
-      certificateLink: null,
     },
     {
       institution: "St. Paul's School",
@@ -25,7 +24,6 @@ export function Education({ isDark }: EducationProps) {
       period: '2021 – 2022',
       grade: '88%',
       image: 'https://skoodos.com/public/uploads/optimized/1651746437.png',
-      certificateLink: 'https://drive.google.com/file/d/127x-hOJtGxQDwaRbu7AP2hLbmcBKUp5W/view?usp=sharing',
     },
     {
       institution: 'Guru Tech Bahadur High School',
@@ -33,15 +31,8 @@ export function Education({ isDark }: EducationProps) {
       period: '2019 – 2020',
       grade: '90%',
       image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4_SBZtt0y_bWmO8wWrRwa_kTlDCkvsJFeg&s',
-      certificateLink: 'https://drive.google.com/file/d/1XXzOKVgETlmc3PLT35z6RZP--omAVJ03/view?usp=sharing',
     },
   ];
-
-  const handleCardClick = (certificateLink: string | null) => {
-    if (certificateLink) {
-      window.open(certificateLink, '_blank');
-    }
-  };
 
   return (
     <section
@@ -81,10 +72,7 @@ export function Education({ isDark }: EducationProps) {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: index * 0.2 }}
               whileHover={{ y: -10, scale: 1.02 }}
-              onClick={() => handleCardClick(edu.certificateLink)}
-              className={`relative rounded-2xl overflow-hidden shadow-2xl group ${
-                edu.certificateLink ? 'cursor-pointer' : 'cursor-default'
-              }`}
+              className="relative rounded-2xl overflow-hidden shadow-2xl group"
               style={{
                 minHeight: '400px',
               }}
@@ -136,13 +124,6 @@ export function Education({ isDark }: EducationProps) {
                   </span>
                 </div>
 
-                {edu.certificateLink && (
-                  <div className="mt-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <p className="text-green-400 text-xs font-semibold">
-                      Click to view certificate →
-                    </p>
-                  </div>
-                )}
               </div>
 
               <motion.div

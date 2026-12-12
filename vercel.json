@@ -1,0 +1,48 @@
+{
+  "rewrites": [
+    {
+      "source": "/presentme",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/presentme/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/knowme",
+      "destination": "/knowme.json"
+    },
+    {
+      "source": "/knownme",
+      "destination": "/knowme.json"
+    },
+    {
+      "source": "/knowmeai",
+      "destination": "/knowme.json"
+    },
+    {
+      "source": "/knownmeai",
+      "destination": "/knowme.json"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/knowmeai",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"knowme.json\""
+        }
+      ]
+    },
+    {
+      "source": "/knownmeai",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"knowme.json\""
+        }
+      ]
+    }
+  ]
+}

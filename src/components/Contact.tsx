@@ -1,6 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
-import { Mail, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle } from 'lucide-react';
+import { Mail, Github, Linkedin, Send, CheckCircle, AlertCircle } from 'lucide-react';
 
 interface ContactProps {
   isDark: boolean;
@@ -62,12 +62,6 @@ export function Contact({ isDark }: ContactProps) {
       label: 'Email',
       value: 'workwithanjali.v@gmail.com',
       link: 'mailto:workwithanjali.v@gmail.com',
-    },
-    {
-      icon: MapPin,
-      label: 'Location',
-      value: 'Rourkela, Odisha',
-      link: null,
     },
     {
       icon: Github,

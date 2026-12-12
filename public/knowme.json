@@ -1,8 +1,8 @@
 {
   "name": "Anjali Viswakarma",
   "headline": "Software Development Engineer",
-  "summary": "Assistant System Engineer at Tata Consultancy Services, based in Bangalore, focused on Java Spring Boot and C# ASP.NET development across full-stack and BFSI domains.",
-  "resume": "https://resume.anjali.tech",
+  "summary": "Assistant System Engineer at Tata Consultancy Services, focused on Java Spring Boot and C# ASP.NET, with hands-on full-stack experience using React, PostgreSQL, and MySQL.",
+  "resume": "https://resume.anjaliv.tech",
   "focusAreas": [
     "Java Spring Boot Development",
     "ASP.NET Development"
@@ -12,18 +12,19 @@
       "company": "Tata Consultancy Services",
       "role": "Assistant System Engineer",
       "period": "October 2026 - Present",
-      "location": "Bangalore",
-      "domain": "BFSI"
+      "location": "Bangalore"
     }
   ],
   "training": [
     {
       "provider": "Tata Consultancy Services - ILP",
       "program": "BFSI",
+      "period": "October 2026 - December 2026",
       "location": "Bangalore",
       "technologies": [
         "C#",
-        "ASP.NET"
+        "ASP.NET",
+        ".NET Framework"
       ]
     },
     {
@@ -43,7 +44,7 @@
       "institution": "Government College of Engineering, Keonjhar",
       "degree": "B.Tech in Computer Science",
       "period": "2022 - 2026",
-      "grade": "GPA: 7.88"
+      "grade": "CGPA: 8.13"
     },
     {
       "institution": "St. Paul's School",
@@ -61,17 +62,19 @@
   "projects": [
     {
       "name": "B-Loan Origination",
-      "description": "A centralized BFSI loan origination system for banks and NBFCs to manage the loan journey from application and document submission through KYC verification, review, approval or rejection, disbursement, and repayment tracking.",
+      "description": "A centralized loan-origination workflow using PostgreSQL for data storage and an HTML, CSS, and JavaScript frontend, covering application submission, review, approval, and repayment tracking.",
       "technologies": [
         "C#",
         "ASP.NET",
-        "SQL Server",
-        "BFSI"
+        "PostgreSQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
       ]
     },
     {
       "name": "Inventory Management System",
-      "description": "A full-stack inventory platform for managing suppliers, products, stock, and sales, with REST APIs, MySQL persistence, stock updates, transaction handling, and validation.",
+      "description": "A full-stack inventory platform for managing suppliers, products, stock, and sales, with Spring Boot REST APIs, MySQL persistence, a React frontend, stock updates, transaction handling, and validation.",
       "technologies": [
         "Java",
         "Spring Boot",
@@ -89,7 +92,7 @@
     "Spring Data JPA",
     "C#",
     "ASP.NET",
-    "SQL Server",
+    "PostgreSQL",
     "MySQL",
     "REST APIs",
     "React",

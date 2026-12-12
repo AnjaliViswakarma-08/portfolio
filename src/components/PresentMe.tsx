@@ -27,7 +27,7 @@ const focusAreas = [
     details: [
       'Built Spring Boot REST APIs with Spring Data JPA and MySQL persistence.',
       'Worked across supplier and product management, stock updates, sales handling, and validation.',
-      'Connected the backend with a React and TypeScript frontend.',
+      'Built a React and TypeScript frontend for the inventory management system.',
     ],
     tags: ['Java', 'Spring Boot', 'Spring Data JPA', 'REST APIs', 'MySQL', 'React'],
     link: 'https://github.com/AnjaliViswakarma-08/InventoryMS',
@@ -36,17 +36,16 @@ const focusAreas = [
   {
     id: 'aspnet',
     title: 'C# + ASP.NET',
-    subtitle: 'BFSI workflow design and .NET training',
+    subtitle: '.NET development and workflow design',
     icon: Database,
     accent: 'from-violet-400 to-indigo-500',
     description:
-      'During TCS ILP training in Bangalore, I pursued the BFSI domain with a C# and ASP.NET technology stack.',
+      'During TCS ILP training, I used C#, ASP.NET, and .NET Framework to design a structured workflow application.',
     details: [
-      'Designed B-Loan Origination for banks and NBFCs to manage the end-to-end loan journey.',
-      'Covered applications, document collection, KYC verification, review, approval or rejection, disbursement, and repayment.',
-      'Focused on clear workflow stages and visibility throughout loan processing.',
+      'Designed an end-to-end workflow covering application intake, document collection, review, and approval.',
+      'Built the frontend with HTML, CSS, and JavaScript, with PostgreSQL for data storage.',
     ],
-    tags: ['C#', 'ASP.NET', 'SQL Server', 'BFSI', 'Loan Origination'],
+    tags: ['C#', 'ASP.NET', '.NET Framework', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript'],
     link: null,
     linkLabel: null,
   },
@@ -95,7 +94,7 @@ const quickLinks = [
   },
   {
     label: 'Resume',
-    href: 'https://resume.anjali.tech',
+    href: 'https://resume.anjaliv.tech',
     icon: ArrowUpRight,
     className: 'border border-white/20 text-white hover:bg-white/10',
   },
@@ -136,7 +135,7 @@ export function PresentMe() {
       <div className="relative z-10 mx-auto max-w-7xl px-5 pb-24 pt-6 sm:px-8">
         <header className="mb-10 flex items-center justify-between">
           <a href="/" className="text-sm font-bold tracking-[0.2em] text-white/80">
-            ANJALI.V
+            anjali.v
           </a>
           <nav className="flex items-center gap-5 text-sm text-gray-300">
             <a href="#java-spring" className="hidden transition hover:text-emerald-300 sm:inline">
@@ -168,16 +167,15 @@ export function PresentMe() {
                 className="absolute inset-0 h-full w-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#080b12] via-[#080b12]/10 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-[#080b12]/10 lg:to-[#080b12]/40" />
-              <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white/15 bg-black/35 px-3 py-1.5 text-xs font-medium text-white/90 backdrop-blur-md">
-                <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
-                Open to building what matters
-              </div>
             </div>
 
             <div className="relative flex flex-col justify-center p-7 sm:p-10 lg:p-12">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-emerald-300">
-                Software Development Engineer
-              </p>
+              <div className="mb-5 flex justify-end">
+                <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/35 px-3 py-1.5 text-xs font-medium text-white/90 backdrop-blur-md">
+                  <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
+                  Open to building what matters
+                </div>
+              </div>
               <h1 className="mb-2 text-4xl font-black tracking-tight sm:text-5xl lg:text-6xl">
                 Anjali <span className="text-emerald-300">Viswakarma</span>
               </h1>
@@ -185,8 +183,8 @@ export function PresentMe() {
                 Assistant System Engineer at TCS
               </p>
               <p className="max-w-3xl text-base leading-7 text-gray-300 sm:text-lg">
-                Focused on Java Spring Boot and C# ASP.NET development, with project
-                experience across full-stack applications and BFSI workflows.
+                Focused on Java Spring Boot and C# ASP.NET development, with hands-on
+                experience delivering full-stack applications and workflow solutions.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-3">

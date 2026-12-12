@@ -48,14 +48,8 @@ export function About({ isDark }: AboutProps) {
               isDark ? 'text-gray-300' : 'text-gray-700'
             }`}
           >
-            <p className="mb-4">
-              I'm an Assistant System Engineer at Tata Consultancy Services, based in Bangalore, with hands-on experience in Java Spring Boot and C# ASP.NET development.
-            </p>
-            <p className="mb-4">
-              I joined TCS in October 2026 after completing ILP training in Bangalore in the BFSI domain with C# and ASP.NET. I also completed Java Full Stack training at J-Spiders, Bhubaneswar, and enjoy building scalable, enterprise-ready applications.
-            </p>
             <p>
-              I focus on clean backend architecture, REST APIs, relational databases, and practical end-to-end delivery across Java and .NET ecosystems.
+              I’m an Assistant System Engineer at TCS with hands-on experience building Java Spring Boot and C# ASP.NET applications using PostgreSQL, MySQL, and React.
             </p>
           </motion.div>
 
