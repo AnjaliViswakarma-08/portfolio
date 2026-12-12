@@ -30,7 +30,7 @@ export function Header({ isDark, toggleTheme }: HeaderProps) {
 
         <div className="flex items-center gap-8">
           <div className="hidden md:flex gap-6">
-            {['About', 'Skills', 'Education', 'Projects', 'Certifications', 'Contact'].map((item) => (
+            {['About', 'Skills', 'Experience', 'Training', 'Education', 'Projects', 'Contact'].map((item) => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item.toLowerCase())}
@@ -42,15 +42,6 @@ export function Header({ isDark, toggleTheme }: HeaderProps) {
               </button>
             ))}
           </div>
-
-          <a
-            href="/Crack%20TCS.html"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full border border-green-500/60 px-3 py-2 text-xs font-semibold text-green-500 transition-colors hover:bg-green-500 hover:text-white md:px-4 md:text-sm"
-          >
-            Let's Crack TCS
-          </a>
 
           <button
             onClick={toggleTheme}

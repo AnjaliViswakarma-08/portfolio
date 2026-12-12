@@ -12,27 +12,19 @@ export function Projects({ isDark }: ProjectsProps) {
 
   const projects = [
     {
-      title: 'Smart Examination Preparation Assistant',
+      title: 'B-Loan Origination',
       description:
-        'Full-stack exam preparation platform with flashcards, mock tests, and progress tracking. Built with modern technologies for optimal learning experience.',
-      tech: ['React', 'TypeScript', 'Django', 'MongoDB Atlas', 'Tailwind CSS', 'NLP'],
-      github: 'https://github.com/AnjaliViswakarma-08',
+        'Designed a centralized BFSI loan origination system for banks and NBFCs to manage the complete loan journey—from application and document submission through KYC verification, review, approval or rejection, disbursement, and repayment tracking.',
+      tech: ['C#', 'ASP.NET', 'SQL Server', 'BFSI'],
+      github: null,
       demo: null,
     },
     {
-      title: 'Student Management System',
+      title: 'Inventory Management System',
       description:
-        'Java-based CRUD application with file-based persistence using OOP principles. Manages student records with efficient data handling.',
-      tech: ['Core Java', 'File Handling', 'OOP'],
-      github: 'https://github.com/AnjaliViswakarma-08',
-      demo: null,
-    },
-    {
-      title: 'Library Management System',
-      description:
-        'Comprehensive library management solution with book tracking, user management, and transaction handling using core Java.',
-      tech: ['Core Java', 'File Handling', 'CRUD Operations'],
-      github: 'https://github.com/AnjaliViswakarma-08',
+        'A full-stack inventory platform for supplier, product, stock, and sales management. It uses Spring Boot REST APIs with MySQL persistence and includes stock updates, transaction handling, validation, and React-based frontend integration.',
+      tech: ['Java', 'Spring Boot', 'Spring Data JPA', 'MySQL', 'React', 'REST APIs'],
+      github: 'https://github.com/AnjaliViswakarma-08/InventoryMS',
       demo: null,
     },
   ];
@@ -101,17 +93,19 @@ export function Projects({ isDark }: ProjectsProps) {
                 </div>
 
                 <div className="flex gap-4">
-                  <motion.a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                    className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-green-500 to-green-700 text-white font-medium shadow-md hover:shadow-lg transition-all"
-                  >
-                    <Github size={18} />
-                    GitHub
-                  </motion.a>
+                  {project.github && (
+                    <motion.a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-green-500 to-green-700 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                    >
+                      <Github size={18} />
+                      GitHub
+                    </motion.a>
+                  )}
                   {project.demo && (
                     <motion.a
                       href={project.demo}

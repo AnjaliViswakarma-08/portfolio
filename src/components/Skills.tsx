@@ -11,40 +11,40 @@ export function Skills({ isDark }: SkillsProps) {
 
   const skills = [
     {
-      name: 'Python',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Python.svg',
+      name: 'Java',
+      image: 'https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg',
     },
     {
-      name: 'Django',
-      image: 'https://i0.wp.com/awadhinfo.com/wp-content/uploads/2022/07/simplydjango.jpg?fit=1600%2C900&ssl=1',
+      name: 'Spring Boot',
+      image: 'https://cdn.worldvectorlogo.com/logos/spring-3.svg',
     },
     {
-      name: 'React',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
+      name: 'C#',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg',
+    },
+    {
+      name: 'ASP.NET',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/.NET_Core_Logo.svg',
+    },
+    {
+      name: 'MySQL',
+      image: 'https://upload.wikimedia.org/wikipedia/en/d/dd/MySQL_logo.svg',
+    },
+    {
+      name: 'REST APIs',
+      image: 'https://uxwing.com/wp-content/themes/uxwing/download/web-app-development/rest-api-icon.png',
     },
     {
       name: 'JavaScript',
       image: 'https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg',
     },
     {
-      name: 'Java',
-      image: 'https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg',
+      name: 'React',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
     },
     {
-      name: 'MongoDB',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg',
-    },
-    {
-      name: 'Postman',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/c/c2/Postman_%28software%29.png',
-    },
-    {
-      name: 'Git',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg',
-    },
-    {
-      name: 'GitHub',
-      image: 'https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png',
+      name: 'TypeScript',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg',
     },
     {
       name: 'HTML',
@@ -59,16 +59,20 @@ export function Skills({ isDark }: SkillsProps) {
       image: 'https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg',
     },
     {
-      name: 'TypeScript',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg',
+      name: 'Python',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Python.svg',
     },
     {
-      name: 'REST APIs',
-      image: 'https://uxwing.com/wp-content/themes/uxwing/download/web-app-development/rest-api-icon.png',
+      name: 'Postman',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/c/c2/Postman_%28software%29.png',
     },
     {
-      name: 'NLP',
-      image: 'https://cdn-icons-png.flaticon.com/512/9831/9831299.png',
+      name: 'Git',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg',
+    },
+    {
+      name: 'GitHub',
+      image: 'https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png',
     },
   ];
 

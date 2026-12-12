@@ -1,0 +1,119 @@
+{
+  "name": "Anjali Viswakarma",
+  "headline": "Software Development Engineer",
+  "summary": "Assistant System Engineer at Tata Consultancy Services, based in Bangalore, focused on Java Spring Boot and C# ASP.NET development across full-stack and BFSI domains.",
+  "resume": "https://resume.anjali.tech",
+  "focusAreas": [
+    "Java Spring Boot Development",
+    "ASP.NET Development"
+  ],
+  "experience": [
+    {
+      "company": "Tata Consultancy Services",
+      "role": "Assistant System Engineer",
+      "period": "October 2026 - Present",
+      "location": "Bangalore",
+      "domain": "BFSI"
+    }
+  ],
+  "training": [
+    {
+      "provider": "Tata Consultancy Services - ILP",
+      "program": "BFSI",
+      "location": "Bangalore",
+      "technologies": [
+        "C#",
+        "ASP.NET"
+      ]
+    },
+    {
+      "provider": "J-Spiders",
+      "program": "Java Full Stack Training",
+      "location": "Bhubaneswar",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "MySQL"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Government College of Engineering, Keonjhar",
+      "degree": "B.Tech in Computer Science",
+      "period": "2022 - 2026",
+      "grade": "GPA: 7.88"
+    },
+    {
+      "institution": "St. Paul's School",
+      "qualification": "Intermediate",
+      "period": "2021 - 2022",
+      "grade": "88%"
+    },
+    {
+      "institution": "Guru Tech Bahadur High School",
+      "qualification": "Matriculation",
+      "period": "2019 - 2020",
+      "grade": "90%"
+    }
+  ],
+  "projects": [
+    {
+      "name": "B-Loan Origination",
+      "description": "A centralized BFSI loan origination system for banks and NBFCs to manage the loan journey from application and document submission through KYC verification, review, approval or rejection, disbursement, and repayment tracking.",
+      "technologies": [
+        "C#",
+        "ASP.NET",
+        "SQL Server",
+        "BFSI"
+      ]
+    },
+    {
+      "name": "Inventory Management System",
+      "description": "A full-stack inventory platform for managing suppliers, products, stock, and sales, with REST APIs, MySQL persistence, stock updates, transaction handling, and validation.",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Spring Data JPA",
+        "MySQL",
+        "React",
+        "REST APIs"
+      ],
+      "repository": "https://github.com/AnjaliViswakarma-08/InventoryMS"
+    }
+  ],
+  "technicalSkills": [
+    "Java",
+    "Spring Boot",
+    "Spring Data JPA",
+    "C#",
+    "ASP.NET",
+    "SQL Server",
+    "MySQL",
+    "REST APIs",
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+    "Python",
+    "Postman",
+    "Git",
+    "GitHub"
+  ],
+  "softSkills": [
+    "Critical Thinking",
+    "Communication",
+    "Teamwork",
+    "Adaptability",
+    "Active Listening"
+  ],
+  "contact": {
+    "email": "workwithanjali.v@gmail.com",
+    "location": "Rourkela, Odisha",
+    "github": "https://github.com/AnjaliViswakarma-08",
+    "linkedin": "https://www.linkedin.com/in/anjaliviswakarma08/"
+  }
+}

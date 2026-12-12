@@ -1,7 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { Mail, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle } from 'lucide-react';
-import emailjs from '@emailjs/browser';
 
 interface ContactProps {
   isDark: boolean;
@@ -25,25 +24,26 @@ export function Contact({ isDark }: ContactProps) {
     setSubmitStatus('idle');
 
     try {
-      // EmailJS configuration
-      const serviceId = 'service_twynj6p';
-      const templateId = 'template_yyeh1i6'; // Replace with your template ID
-      const publicKey = 'I_xM22grHMMVOVIiB'; // Replace with your public key
+      const submission = new FormData(e.currentTarget as HTMLFormElement);
+      submission.append('access_key', '50b38822-4c78-4c64-ab16-f52c1d890abb');
+      submission.append('subject', `Portfolio message from ${formData.name}`);
+      submission.append('from_name', formData.name);
 
-      const templateParams = {
-        name: formData.name,
-        email: formData.email,
-        message: formData.message,
-        title: `Message from ${formData.name}`,
-      };
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: submission,
+      });
+      const data = await response.json();
 
-      await emailjs.send(serviceId, templateId, templateParams, publicKey);
-
-      setSubmitStatus('success');
-      setStatusMessage('Message sent successfully! I\'ll get back to you soon.');
-      setFormData({ name: '', email: '', message: '' });
+      if (response.ok && data.success) {
+        setSubmitStatus('success');
+        setStatusMessage('Message sent successfully! I\'ll get back to you soon.');
+        setFormData({ name: '', email: '', message: '' });
+      } else {
+        throw new Error(data.message || 'Web3Forms submission failed');
+      }
     } catch (error) {
-      console.error('EmailJS error:', error);
+      console.error('Web3Forms error:', error);
       setSubmitStatus('error');
       setStatusMessage('Failed to send message. Please try again or email me directly.');
     } finally {
@@ -196,6 +196,7 @@ export function Contact({ isDark }: ContactProps) {
                 <input
                   type="text"
                   id="name"
+                  name="name"
                   required
                   value={formData.name}
                   onChange={(e) =>
@@ -222,6 +223,7 @@ export function Contact({ isDark }: ContactProps) {
                 <input
                   type="email"
                   id="email"
+                  name="email"
                   required
                   value={formData.email}
                   onChange={(e) =>
@@ -247,6 +249,7 @@ export function Contact({ isDark }: ContactProps) {
                 </label>
                 <textarea
                   id="message"
+                  name="message"
                   required
                   rows={5}
                   value={formData.message}

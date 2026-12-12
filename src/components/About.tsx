@@ -49,13 +49,13 @@ export function About({ isDark }: AboutProps) {
             }`}
           >
             <p className="mb-4">
-              I'm a passionate software developer with a strong foundation in computer science and a love for building scalable, user-friendly applications. My journey in tech has been driven by curiosity and a desire to solve real-world problems through code.
+              I'm an Assistant System Engineer at Tata Consultancy Services, based in Bangalore, with hands-on experience in Java Spring Boot and C# ASP.NET development.
             </p>
             <p className="mb-4">
-              With expertise in full-stack development, I thrive on creating seamless experiences from backend architecture to intuitive frontend interfaces. I believe in writing clean, maintainable code and continuously learning new technologies to stay at the forefront of innovation.
+              I joined TCS in October 2026 after completing ILP training in Bangalore in the BFSI domain with C# and ASP.NET. I also completed Java Full Stack training at J-Spiders, Bhubaneswar, and enjoy building scalable, enterprise-ready applications.
             </p>
             <p>
-              Beyond technical skills, I value collaboration, clear communication, and adaptability. I'm always excited to work with teams that share a passion for excellence and making a positive impact through technology.
+              I focus on clean backend architecture, REST APIs, relational databases, and practical end-to-end delivery across Java and .NET ecosystems.
             </p>
           </motion.div>
 

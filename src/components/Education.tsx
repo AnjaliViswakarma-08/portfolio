@@ -14,9 +14,9 @@ export function Education({ isDark }: EducationProps) {
     {
       institution: 'Government College of Engineering, Keonjhar',
       degree: 'B.Tech in Computer Science',
-      period: '2022 – Present',
+      period: '2022 – 2026',
       grade: 'GPA: 7.88',
-      image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/GCE_Keonjhar.png/640px-GCE_Keonjhar.png',
+      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL8X3iCbExhD8FNvizicRf96olV8LjiSq15GAnXEuwTj-BbRgwpYu7P4U&s=10',
       certificateLink: null,
     },
     {

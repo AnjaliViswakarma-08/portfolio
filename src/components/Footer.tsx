@@ -2,12 +2,13 @@ import { Heart } from 'lucide-react';
 
 interface FooterProps {
   isDark: boolean;
+  className?: string;
 }
 
-export function Footer({ isDark }: FooterProps) {
+export function Footer({ isDark, className = '' }: FooterProps) {
   return (
     <footer
-      className={`py-8 ${
+      className={`py-8 ${className} ${
         isDark ? 'bg-gray-800 border-t border-gray-700' : 'bg-gray-50 border-t border-gray-200'
       }`}
     >
